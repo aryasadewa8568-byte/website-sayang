@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Website for sayangg 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page active" id="page1">
+        <div class="bear">🧸</div>
+        <p class="small-title">H E L L O, S A Y A N G G !</p>
+        <h1>A Little Place<br>For You 💗</h1>
+        <p>Hai manusia favoritku! Ada sesuatu yang ingin aku tunjukkan.</p>
+        <button onclick="nextPage(2)">Buka Punya aku 💌</button>
+    </div>
+
+    <div class="page" id="page2">
+        <div class="bear">🐻</div>
+        <h1>Hai, sayangg! 🌷</h1>
+        <p>
+            Mungkin website ini sederhana,
+            tapi dibuat khusus dengan penuh perhatian.
+            aku cuma ingin membuat kamu tersenyum.
+        </p>
+        <button onclick="nextPage(3)">Ada Apa Lagi? 💗</button>
+        <button class="back" onclick="nextPage(1)">Kembali</button>
+    </div>
+
+    <div class="page" id="page3">
+        <div class="bear">💌</div>
+        <h1>Surat Kecil Untukmu</h1>
+        <p>Ada sesuatu yang ingin aku sampaikan.</p>
+
+        <button onclick="openLetter()">Buka Surat 💗</button>
+
+        <div class="letter" id="letter">
+            <h3>Untuk Tia tersayang 🌸</h3>
+            <p>
+                Hai sayangg...
+
+                Terima kasih sudah hadir dan menjadi
+                bagian dari hari-hari aku.
+
+                Maaf kalau aku terkadang masih suka
+                menyebalkan, kurang peka, atau bikin
+                kamu kesal.
+
+                Tapi satu hal yang harus kamu tahu,
+                aku senang punya kamu.
+
+                Jangan lupa bahagia, ya.
+
+                <br><br>
+                <b>With love, aku ❤️</b>
+            </p>
+        </div>
+
+        <button onclick="nextPage(4)">Lanjut 💕</button>
+        <button class="back" onclick="nextPage(2)">Kembali</button>
+    </div>
+
+    <div class="page" id="page4">
+        <div class="bear">🥺</div>
+        <h1>Kenapa kamu Spesial sayang?</h1>
+
+        <div class="reasons">
+            <div class="reason">
+                😊
+                <h3>Senyummu</h3>
+                <p>Bisa bikin hari aku lebih baik.</p>
+            </div>
+
+            <div class="reason">
+                💕
+                <h3>Kehadiranmu</h3>
+                <p>Membuat semuanya terasa berbeda.</p>
+            </div>
+
+            <div class="reason">
+                🧸
+                <h3>Tingkah Lucumu</h3>
+                <p>Selalu punya cara bikin aku tertawa.</p>
+            </div>
+
+            <div class="reason">
+                🌷
+                <h3>Dirimu Sendiri</h3>
+                <p>aku suka kamu apa adanya.</p>
+            </div>
+        </div>
+
+        <button onclick="nextPage(5)">Lihat Kenangan 📸</button>
+        <button class="back" onclick="nextPage(3)">Kembali</button>
+    </div>
+
+    <div class="page" id="page5">
+        <div class="bear">📸</div>
+        <h1>Our Little Gallery</h1>
+        <p>Beberapa foto kesayangan aku dan kamu 💗</p>
+
+        <div class="gallery">
+            <img src="FOTO 1.jpeg" alt="Kenangan 1">
+            <img src="FOTO 2..jpeg" alt="Kenangan 2">
+            <img src="FOTO 3.jpeg" alt="Kenangan 3">
+        </div>
+
+        <button onclick="nextPage(6)">Masih Ada Lagi 🥺</button>
+        <button class="back" onclick="nextPage(4)">Kembali</button>
+    </div>
+
+    <div class="page surprise" id="page6">
+        <div class="bear">🐻‍❄️</div>
+        <h1>Eh, sayang! Tunggu Dulu...</h1>
+        <p>Masih ada satu kejutan kecil untuk kamu.</p>
+
+        <button onclick="showSecret()">
+            Klik Kalau Sayang aku 💗
+        </button>
+
+        <div id="secret">
+            <h2>YEAYYYY!!! 😭💕</h2>
+            <p>
+                aku sayang kamu Tiaaa!
+
+                Jangan pernah merasa sendirian, ya.
+                Semoga hari-harimu selalu dipenuhi
+                hal-hal baik.
+
+                <br><br>
+                <b>You're my favorite person! 💗</b>
+            </p>
+            <div class="bear">🧸💐💗</div>
+        </div>
+
+        <button class="back" onclick="nextPage(5)">Kembali</button>
+    </div>
+
+    <footer>
+        Dibuat dengan penuh cinta oleh aku 💗
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
